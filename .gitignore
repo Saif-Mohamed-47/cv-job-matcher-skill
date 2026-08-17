@@ -1,0 +1,14 @@
+# Private / Personal files
+*.pdf
+*.png
+send_*.py
+*application*.md
+*proof*
+*password*
+*desc*.txt
+*.json
+*inspect*.py
+auto_job_bot.py
+submit_bot.py
+update_cv.py
+generate_cv_pdf.py
