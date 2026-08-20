@@ -1,44 +1,16 @@
-# CV Job Matcher & Application Agent (Skill)
+# CV Job Matcher & Dual-Engine Autonomous Applicant
 
-An autonomous AI Agent skill designed to analyze candidate resumes/CVs, discover live remote job opportunities matching the candidate's existing skill set, and generate tailored, humanized application packages with deterministic guardrails.
+An agentic skill designed for automated CV analysis, remote/relocation job discovery, and dual-engine application dispatch:
+1. **Engine A (Verified Direct Outreach)**: Generates highly tailored technical pitches aligned with candidate strengths and role requirements.
+2. **Engine B (Automated ATS Portal Submission)**: Automates browser-based form filling and resume uploads across major Applicant Tracking Systems (Workable, Teamtailor, Greenhouse, Lever, Ashby).
 
----
+## Features
+- **Zero-Guessing Email Policy**: Strictly enforces verified email communication to prevent delivery failures and bounces.
+- **Dual-Engine Dispatch**: Seamlessly switches between recruiter outreach and browser-based ATS job portal submissions.
+- **Role-Tailored Pitches**: Automatically maps candidate projects and strengths to the job's core technical requirements.
+- **Deterministic Guardrails**: Operates with zero tech-stack hallucination.
 
-## Key Features
-
-- **Automated Resume Ingestion & Parsing**: Extracts technical skills, project scopes, experience levels, and domain strengths from candidate profiles.
-- **Live Remote Job Discovery**: Searches and filters active remote openings across global job platforms (Hacker News "Who is hiring", RemoteOK, WeWorkRemotely, Wellfound).
-- **Humanized & Tailored Pitching**: Dynamically drafts personalized, impact-oriented cover letters and application responses matching specific company tech stacks and problem domains.
-- **Keyword & Gatekeeper Verification**: Identifies hidden job screening requirements and secret verification codes (e.g., anti-spam keywords).
-- **Safety & Explicit User Approval (Hard Rules)**: Enforces deterministic approval gates before any final submission or automated email dispatch.
-- **Model Context Protocol (MCP) Compatible**: Designed as an agentic tool with structured schema for agent-to-tool orchestration.
-
----
-
-## Core Workflow
-
-```mermaid
-flowchart LR
-    A[CV / Resume Ingestion] --> B[Skill & Project Extraction]
-    B --> C[Live Remote Search & Filtering]
-    C --> D[Tailored Pitch & Cover Letter Generation]
-    D --> E[Explicit User Approval Gate]
-    E --> F[Automated Dispatch / Email SMTP]
-```
-
----
-
-## Repository Structure
-
-```text
-├── SKILL.md                 # Agent instructions, hard rules, and execution steps
-├── README.md                # Project overview and architecture
-└── scripts/
-    ├── job_discovery.py     # Automated job board scraping pipeline
-    └── mailer.py            # Secure SMTP dispatcher with attachment support
-```
-
----
-
-## License
-MIT License
+## Setup & Usage
+1. Configure candidate resume and preferences.
+2. Run the matcher skill in your AI development environment.
+3. Review generated pitches and ATS screenshot proofs before final dispatch.

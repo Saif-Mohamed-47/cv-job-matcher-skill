@@ -1,14 +1,11 @@
-# Private / Personal files
 *.pdf
 *.png
-send_*.py
-*application*.md
-*proof*
-*password*
-*desc*.txt
+*.jpg
+*.jpeg
+*.log
 *.json
-*inspect*.py
-auto_job_bot.py
-submit_bot.py
-update_cv.py
-generate_cv_pdf.py
+*proof*
+*temp*
+scratch/
+__pycache__/
+.env
