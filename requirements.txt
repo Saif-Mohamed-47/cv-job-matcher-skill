@@ -1,0 +1,2 @@
+# Sayyad AI (صَيّاد) Dependencies
+playwright>=1.40.0
