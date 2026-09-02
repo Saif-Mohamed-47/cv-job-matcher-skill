@@ -59,3 +59,16 @@ except Exception:
 
 CV_FILENAME = profile_data.get("cv_file", "candidate_cv.pdf")
 CV_PATH = PROJECT_ROOT / CV_FILENAME
+
+def check_profile_configured() -> tuple[bool, str]:
+    """Checks if candidate profile is properly configured by the user."""
+    if not PROFILE_PATH.exists():
+        return False, "Candidate profile (core/candidate_profile.json) is missing. Please share your CV or create your profile from core/candidate_profile.example.json."
+    try:
+        data = get_candidate_profile()
+        email = data.get("personal", {}).get("email", "")
+        if "example.com" in email or not email:
+            return False, "Profile contains default placeholder data. Please update core/candidate_profile.json with your real info or share your CV."
+    except Exception as e:
+        return False, f"Could not read profile: {e}"
+    return True, "Configured"
