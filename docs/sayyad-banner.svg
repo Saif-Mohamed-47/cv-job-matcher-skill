@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#070a12"/>
+    </linearGradient>
+    <linearGradient id="cyanGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="360" rx="16" fill="url(#bg)" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Subtle Grid Lines -->
+  <g stroke="#1e293b" stroke-width="0.75" opacity="0.4">
+    <line x1="0" y1="90" x2="1200" y2="90"/>
+    <line x1="0" y1="180" x2="1200" y2="180"/>
+    <line x1="0" y1="270" x2="1200" y2="270"/>
+    <line x1="300" y1="0" x2="300" y2="360"/>
+    <line x1="600" y1="0" x2="600" y2="360"/>
+    <line x1="900" y1="0" x2="900" y2="360"/>
+  </g>
+
+  <!-- Falcon / Hunter Logo Icon -->
+  <g transform="translate(370, 75)">
+    <!-- Falcon Head Outline -->
+    <path d="M 40 10 C 25 10 10 22 5 38 C 0 52 5 70 18 80 C 22 83 30 87 35 90 C 28 85 24 75 25 65 C 26 50 38 42 48 38 C 55 35 68 32 75 20 C 70 25 60 28 50 28 C 45 28 42 22 45 18 C 47 14 55 12 60 10 C 53 10 46 10 40 10 Z" fill="#ffffff" filter="url(#glow)"/>
+    <!-- Falcon Eye -->
+    <circle cx="32" cy="40" r="4" fill="#38bdf8"/>
+    <!-- Falcon Beak -->
+    <path d="M 12 55 C 5 60 -5 72 -2 78 C 5 76 12 70 18 64 Z" fill="#38bdf8"/>
+  </g>
+
+  <!-- Title: Sayyad AI / صياد -->
+  <g transform="translate(480, 145)">
+    <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="76" font-weight="900" fill="#ffffff" letter-spacing="-2">
+      Sayyad<tspan fill="url(#cyanGrad)">AI</tspan>
+    </text>
+    <!-- Arabic Calligraphic Subtitle -->
+    <text x="365" y="-6" font-family="'Segoe UI', Tahoma, Arial" font-size="44" font-weight="800" fill="#38bdf8" opacity="0.9">
+      صَيّاد
+    </text>
+  </g>
+
+  <!-- Tagline Inspired by AIHawk -->
+  <text x="600" y="210" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="500" fill="#e2e8f0" letter-spacing="-0.2">
+    Born as an autonomous AI job applicant. Evolving into an end-to-end career intelligence engine.
+  </text>
+  <text x="600" y="240" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="400" fill="#94a3b8">
+    Evaluates job fit (1–5 score) · Generates tailored ATS resumes · Submits applications · Tracks recruiter replies.
+  </text>
+
+  <!-- Badges / Pill Tags -->
+  <g transform="translate(240, 280)">
+    <!-- Badge 1: 100% Autonomous -->
+    <rect x="0" y="0" width="160" height="32" rx="16" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <circle cx="16" cy="16" r="5" fill="#10b981"/>
+    <text x="28" y="21" font-family="-apple-system, sans-serif" font-size="13" font-weight="600" fill="#f8fafc">100% Autonomous</text>
+
+    <!-- Badge 2: ATS Multi-Engine -->
+    <rect x="175" y="0" width="180" height="32" rx="16" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="265" y="21" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="13" font-weight="600" fill="#38bdf8">Greenhouse · Lever · Ashby</text>
+
+    <!-- Badge 3: Dynamic Tailoring -->
+    <rect x="370" y="0" width="170" height="32" rx="16" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="455" y="21" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="13" font-weight="600" fill="#a78bfa">Dynamic ATS Tailorer</text>
+
+    <!-- Badge 4: Inbox Tracker -->
+    <rect x="555" y="0" width="160" height="32" rx="16" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="635" y="21" text-anchor="middle" font-family="-apple-system, sans-serif" font-size="13" font-weight="600" fill="#f59e0b">Live Reply Tracker</text>
+  </g>
+</svg>

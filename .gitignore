@@ -1,11 +1,25 @@
+# Environment & Credentials
+.env
+.env.local
+
+# Candidate Private Data & History
+core/candidate_profile.json
+data/applications_history.json
+data/tailored_cvs/
+screenshots/
 *.pdf
 *.png
 *.jpg
 *.jpeg
 *.log
-*.json
 *proof*
 *temp*
-scratch/
+
+# Python & System Cache
 __pycache__/
-.env
+*.py[cod]
+*$py.class
+.pytest_cache/
+scratch/
+.DS_Store
+Thumbs.db

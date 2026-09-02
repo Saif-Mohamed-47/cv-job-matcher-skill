@@ -1,0 +1,53 @@
+{
+  "personal": {
+    "first_name": "Alex",
+    "last_name": "Morgan",
+    "full_name": "Alex Morgan",
+    "email": "alex.morgan@example.com",
+    "phone": "+1-555-0199",
+    "location": "San Francisco, CA (Remote Worldwide)",
+    "city": "San Francisco",
+    "country": "United States",
+    "timezone": "UTC-8 / Flexible",
+    "headline": "AI & Python Engineer | Autonomous Agents (MCP) & ML Pipelines",
+    "github": "https://github.com/your-username",
+    "linkedin": "https://www.linkedin.com/in/your-profile",
+    "portfolio": "https://your-portfolio.dev"
+  },
+  "career": {
+    "education": "B.Sc. in Computer Science & Artificial Intelligence",
+    "university": "University Faculty of Computing & AI",
+    "availability": "Immediate (Remote Contractor, Full-time Remote, or Internship)",
+    "preferred_work_type": "Remote Worldwide / Flexible Timezones",
+    "expected_salary_monthly_usd": "2000-3500",
+    "expected_salary_annual_usd": "30000-50000",
+    "expected_salary_egp": "30000"
+  },
+  "technical_skills": {
+    "languages": [
+      "Python",
+      "C++",
+      "SQL",
+      "Bash"
+    ],
+    "frameworks_and_tools": [
+      "FastAPI",
+      "Flask",
+      "PyTorch",
+      "TensorFlow",
+      "Scikit-Learn",
+      "Playwright",
+      "Docker",
+      "Git"
+    ],
+    "specialties": [
+      "Autonomous AI Agents (Model Context Protocol / MCP)",
+      "LLM Integration & Prompt Engineering",
+      "Machine Learning & Deep Learning Pipelines",
+      "Data Scraping & ETL Automation",
+      "RESTful API Development & Microservices"
+    ]
+  },
+  "summary": "AI & Python Engineer with proven hands-on experience building scalable data processing pipelines, machine learning models, and autonomous AI agents implementing Model Context Protocol (MCP).",
+  "cv_file": "candidate_cv.pdf"
+}
