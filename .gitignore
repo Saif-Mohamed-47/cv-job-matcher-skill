@@ -23,3 +23,6 @@ __pycache__/
 scratch/
 .DS_Store
 Thumbs.db
+
+# examples/ is committed on purpose: real generated output, not local scratch
+!examples/**

@@ -1,0 +1,54 @@
+{
+  "_note": "Fictional candidate used to produce every file in examples/. Name, email, phone and links are placeholders. Not a real person.",
+  "personal": {
+    "first_name": "Youssef",
+    "last_name": "Adel",
+    "full_name": "Youssef Adel",
+    "email": "youssef.adel@example.com",
+    "phone": "+20-100-000-0000",
+    "location": "Cairo, Egypt (Remote Worldwide)",
+    "city": "Cairo",
+    "country": "Egypt",
+    "timezone": "UTC+2 / Flexible",
+    "headline": "AI & Python Engineer | ML Pipelines & LLM Agents",
+    "github": "https://github.com/example-candidate",
+    "linkedin": "https://www.linkedin.com/in/example-candidate",
+    "portfolio": "https://example.com"
+  },
+  "career": {
+    "education": "B.Sc. in Computer Engineering",
+    "education_years": "2021 - 2026 (Expected)",
+    "university": "Example University, Faculty of Engineering",
+    "availability": "immediately (remote contract or full-time)",
+    "preferred_work_type": "Remote Worldwide / Flexible Timezones",
+    "expected_salary_monthly_usd": "1500-2500",
+    "expected_salary_annual_usd": "18000-30000",
+    "expected_salary_egp": "25000"
+  },
+  "technical_skills": {
+    "languages": [
+      "Python",
+      "C++",
+      "SQL",
+      "Bash"
+    ],
+    "frameworks_and_tools": [
+      "FastAPI",
+      "Flask",
+      "PyTorch",
+      "TensorFlow",
+      "Scikit-Learn",
+      "Playwright",
+      "Docker",
+      "Git"
+    ],
+    "specialties": [
+      "LLM Integration & Prompt Engineering",
+      "Machine Learning & Deep Learning Pipelines",
+      "Data Scraping & ETL Automation",
+      "RESTful API Development & Microservices"
+    ]
+  },
+  "summary": "Computer engineering student who builds Python data pipelines, small ML models and LLM-backed tools.",
+  "cv_file": "candidate_cv.pdf"
+}

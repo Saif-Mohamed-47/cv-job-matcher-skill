@@ -17,6 +17,15 @@
 
 <hr>
 
+## 👀 See it working
+
+- [`examples/scoring-table.md`](examples/scoring-table.md): the fit scores the evaluator gave 8 real public postings, plus the ATS PDF and cover letter it generated from the same profile in [`examples/cv/`](examples/cv/).
+- [`examples/pipeline-run.png`](examples/pipeline-run.png): the actual `python main.py tailor` run, with the verbatim terminal output in [`examples/run-log.txt`](examples/run-log.txt).
+
+*The examples use a fictional candidate and public postings. The apply, email and reply-tracking steps need a real candidate account and mailbox, so they are not demonstrated there; [`examples/README.md`](examples/README.md) says what each file is and how to reproduce it.*
+
+<hr>
+
 ## 🦅 About Sayyad AI (صَيّاد)
 
 **Sayyad AI** (*"The Hunter"*) is a dual-engine autonomous job search and application suite built for modern software engineers and AI practitioners. 

@@ -1,0 +1,132 @@
+$ python main.py evaluate --text examples/job-postings/01-zencastr-senior-machine-learning-engineer.txt --company "Zencastr" --role "Senior Machine Learning Engineer"
+[JOB EVALUATOR] Evaluating provided job description text...
+========================================================================
+JOB FIT EVALUATION REPORT: Senior Machine Learning Engineer @ Zencastr
+========================================================================
+Global Fit Score: 3.1 / 5.0
+Recommendation:   MODERATE FIT (Apply with Tailored Customization)
+Remote Policy:    Onsite / Hybrid / Unspecified
+Experience Fit:   Senior/Lead Role
+------------------------------------------------------------------------
+Matched Core Skills (7): python, pytorch, tensorflow, scikit-learn, machine learning, docker, sql
+Additional Requirements (4): apis, kubernetes, mongodb, aws
+========================================================================
+
+$ python main.py evaluate --text examples/job-postings/02-lingaro-fullstack-data-scientist-freelancer.txt --company "Lingaro" --role "Fullstack Data Scientist - freelancer"
+[JOB EVALUATOR] Evaluating provided job description text...
+========================================================================
+JOB FIT EVALUATION REPORT: Fullstack Data Scientist - freelancer @ Lingaro
+========================================================================
+Global Fit Score: 2.5 / 5.0
+Recommendation:   MODERATE FIT (Apply with Tailored Customization)
+Remote Policy:    Onsite / Hybrid / Unspecified
+Experience Fit:   Senior/Lead Role
+------------------------------------------------------------------------
+Matched Core Skills (5): python, machine learning, llm, docker, github actions
+Additional Requirements (10): llms, generative ai, ai agents, mcp, kubernetes, ci/cd
+========================================================================
+
+$ python main.py evaluate --text examples/job-postings/03-trm-labs-senior-software-engineer-internal-tools.txt --company "TRM Labs" --role "Senior Software Engineer, Internal Tools & AI Automation"
+[JOB EVALUATOR] Evaluating provided job description text...
+========================================================================
+JOB FIT EVALUATION REPORT: Senior Software Engineer, Internal Tools & AI Automation @ TRM Labs
+========================================================================
+Global Fit Score: 3.2 / 5.0
+Recommendation:   MODERATE FIT (Apply with Tailored Customization)
+Remote Policy:    Remote / Distributed
+Experience Fit:   Senior/Lead Role
+------------------------------------------------------------------------
+Matched Core Skills (1): python
+Additional Requirements (1): mcp
+========================================================================
+
+$ python main.py evaluate --text examples/job-postings/04-roboflow-forward-deployed-engineer-singapore.txt --company "Roboflow" --role "Forward Deployed Engineer - Singapore"
+[JOB EVALUATOR] Evaluating provided job description text...
+========================================================================
+JOB FIT EVALUATION REPORT: Forward Deployed Engineer - Singapore @ Roboflow
+========================================================================
+Global Fit Score: 3.2 / 5.0
+Recommendation:   MODERATE FIT (Apply with Tailored Customization)
+Remote Policy:    Remote / Distributed
+Experience Fit:   Senior/Lead Role
+------------------------------------------------------------------------
+Matched Core Skills (3): python, machine learning, docker
+Additional Requirements (3): computer vision, kubernetes, linux
+========================================================================
+
+$ python main.py evaluate --text examples/job-postings/05-babylist-staff-machine-learning-engineer.txt --company "Babylist" --role "Staff Machine Learning Engineer"
+[JOB EVALUATOR] Evaluating provided job description text...
+========================================================================
+JOB FIT EVALUATION REPORT: Staff Machine Learning Engineer @ Babylist
+========================================================================
+Global Fit Score: 3.6 / 5.0
+Recommendation:   SOLID MATCH (Recommended to Apply)
+Remote Policy:    Remote / Distributed
+Experience Fit:   Senior/Lead Role
+------------------------------------------------------------------------
+Matched Core Skills (5): python, machine learning, deep learning, mysql, github actions
+Additional Requirements (2): kubernetes, aws
+========================================================================
+
+$ python main.py evaluate --text examples/job-postings/06-reddit-principal-data-scientist-user-ecosystem.txt --company "Reddit" --role "Principal Data Scientist, User Ecosystem"
+[JOB EVALUATOR] Evaluating provided job description text...
+========================================================================
+JOB FIT EVALUATION REPORT: Principal Data Scientist, User Ecosystem @ Reddit
+========================================================================
+Global Fit Score: 3.7 / 5.0
+Recommendation:   SOLID MATCH (Recommended to Apply)
+Remote Policy:    Onsite / Hybrid / Unspecified
+Experience Fit:   Senior/Lead Role
+------------------------------------------------------------------------
+Matched Core Skills (2): pytorch, machine learning
+Additional Requirements (0): None
+========================================================================
+
+$ python main.py evaluate --text examples/job-postings/07-canonical-software-developer-backend-saas.txt --company "Canonical" --role "Software Developer (Backend SaaS)"
+[JOB EVALUATOR] Evaluating provided job description text...
+========================================================================
+JOB FIT EVALUATION REPORT: Software Developer (Backend SaaS) @ Canonical
+========================================================================
+Global Fit Score: 3.9 / 5.0
+Recommendation:   SOLID MATCH (Recommended to Apply)
+Remote Policy:    Remote / Distributed
+Experience Fit:   Suitable (Entry/Mid/Flexible)
+------------------------------------------------------------------------
+Matched Core Skills (3): python, flask, postgresql
+Additional Requirements (3): django, apis, linux
+========================================================================
+
+$ python main.py evaluate --text examples/job-postings/08-lemon-io-senior-data-engineer.txt --company "Lemon.io" --role "Senior Data Engineer"
+[JOB EVALUATOR] Evaluating provided job description text...
+========================================================================
+JOB FIT EVALUATION REPORT: Senior Data Engineer @ Lemon.io
+========================================================================
+Global Fit Score: 3.2 / 5.0
+Recommendation:   MODERATE FIT (Apply with Tailored Customization)
+Remote Policy:    Onsite / Hybrid / Unspecified
+Experience Fit:   Senior/Lead Role
+------------------------------------------------------------------------
+Matched Core Skills (4): python, machine learning, llm, sql
+Additional Requirements (3): aws, gcp, azure
+========================================================================
+
+$ python main.py tailor --text examples/job-postings/07-canonical-software-developer-backend-saas.txt --company "Canonical" --role "Software Developer (Backend SaaS)"
+
+[JOB EVALUATOR] Evaluating provided job description text...
+========================================================================
+JOB FIT EVALUATION REPORT: Software Developer (Backend SaaS) @ Canonical
+========================================================================
+Global Fit Score: 3.9 / 5.0
+Recommendation:   SOLID MATCH (Recommended to Apply)
+Remote Policy:    Remote / Distributed
+Experience Fit:   Suitable (Entry/Mid/Flexible)
+------------------------------------------------------------------------
+Matched Core Skills (3): python, flask, postgresql
+Additional Requirements (3): django, apis, linux
+========================================================================
+
+[CV TAILORER] Generating dynamic ATS-optimized PDF resume for Software Developer (Backend SaaS) @ Canonical...
+
+[CV TAILORER] Success! Generated files:
+   * Tailored PDF: /downloads/work/cv-job-matcher-skill/data/tailored_cvs/Canonical_Software_Developer__Backend_SaaS__Tailored_CV.pdf
+   * Cover Letter: /downloads/work/cv-job-matcher-skill/data/tailored_cvs/Canonical_Software Developer (Backend SaaS)_Cover_Letter.txt

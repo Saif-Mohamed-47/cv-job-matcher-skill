@@ -22,9 +22,16 @@ class CVTailorer:
         name = self.personal.get("full_name", "Candidate Name")
         email = self.personal.get("email", "candidate@example.com")
         phone = self.personal.get("phone", "+1-555-0199")
-        location = self.personal.get("location", "Ismailia, Egypt (Remote Worldwide)")
+        location = self.personal.get("location", "Remote (Worldwide)")
         github = self.personal.get("github", "https://github.com/your-username")
         linkedin = self.personal.get("linkedin", "https://www.linkedin.com/in/your-profile")
+        # Everything printed on the CV comes from the candidate profile, so a
+        # profile with no personal data renders a CV with no personal data.
+        github_label = self.personal.get("github_label") or github.rstrip("/").rsplit("/", 1)[-1] or "GitHub"
+        headline = self.personal.get("headline", "AI & Python Engineer | Machine Learning & Autonomous Agents")
+        education = self.career.get("education", "B.Sc. in Computer Science & Artificial Intelligence")
+        university = self.career.get("university", "University Faculty of Computing & AI")
+        availability = self.career.get("availability", "Immediate (Remote)")
 
         languages = ", ".join(self.skills.get("languages", ["Python", "C++", "SQL", "Bash"]))
         frameworks = ", ".join(self.skills.get("frameworks_and_tools", ["FastAPI", "Flask", "PyTorch", "TensorFlow", "Scikit-Learn", "Playwright", "Docker", "Git"]))
@@ -76,6 +83,7 @@ class CVTailorer:
     .contacts a {{
         color: #2563eb;
         text-decoration: none;
+        white-space: nowrap;
     }}
     .section {{
         margin-bottom: 11px;
@@ -144,12 +152,12 @@ class CVTailorer:
 
 <div class="header">
     <div class="name">{name}</div>
-    <div class="headline">AI & Python Engineer | Machine Learning & Autonomous Agents</div>
+    <div class="headline">{headline}</div>
     <div class="contacts">
         <span>{email}</span> • 
         <span>{phone}</span> • 
         <span>{location}</span> • 
-        <a href="{github}">GitHub: Saif-Mohamed-47</a> • 
+        <a href="{github}">GitHub: {github_label}</a> • 
         <a href="{linkedin}">LinkedIn Profile</a>
     </div>
 </div>
@@ -157,7 +165,7 @@ class CVTailorer:
 <div class="section">
     <div class="section-title">Professional Summary</div>
     <div class="summary">
-        AI & Python Engineer with proven hands-on expertise building production data processing pipelines, scalable backend microservices, and autonomous AI agents implementing Model Context Protocol (MCP). Specialized in <span class="highlight-badge">{matched_str}</span> and machine learning workflows. Enrolled in B.Sc. in AI Engineering (2022–2027) with deep mathematical grounding, available for immediate engagement in remote contractor or full-time roles across EMEA and international timezones.
+        AI & Python Engineer with proven hands-on expertise building production data processing pipelines, scalable backend microservices, and autonomous AI agents implementing Model Context Protocol (MCP). Specialized in <span class="highlight-badge">{matched_str}</span> and machine learning workflows. Currently completing {education} with deep mathematical grounding; available {availability}.
     </div>
 </div>
 
@@ -227,12 +235,12 @@ class CVTailorer:
     <div class="section-title">Education & Academic Background</div>
     <div class="item">
         <div class="item-header">
-            <span>B.Sc. in Artificial Intelligence Engineering</span>
-            <span>2022 – 2027 (Expected)</span>
+            <span>{education}</span>
+            <span>{self.career.get("education_years", "")}</span>
         </div>
         <div class="item-sub">
-            <span>Faculty of Computers and Artificial Intelligence, Suez Canal University</span>
-            <span>Ismailia, Egypt</span>
+            <span>{university}</span>
+            <span>{location}</span>
         </div>
         <ul class="bullets">
             <li>Comprehensive coursework: Advanced Machine Learning, Deep Neural Networks, Data Structures & Algorithms, Distributed Systems, Linear Algebra, Probability & Statistics.</li>

@@ -1,0 +1,20 @@
+Dear Hiring Team at Canonical,
+
+I am writing to express my strong enthusiasm for the Software Developer (Backend SaaS) position at Canonical. Having developed production-ready Python pipelines, autonomous agent architectures (Model Context Protocol - MCP), and applied machine learning microservices, I am confident in my ability to deliver immediate technical impact to your engineering team.
+
+Why My Background Directly Fits Canonical:
+1. Proven Technical Execution: Extensive hands-on experience developing modular Python systems utilizing Python, Flask, Postgresql, RESTful APIs (FastAPI), and web automation engines (Playwright).
+2. Autonomous Agent Architecture: Actively building systems that leverage LLMs and structured tool invocation protocols (MCP) to automate complex multi-step workflows with high reliability.
+3. Rapid Problem Solver: Pursuing my B.Sc. in AI Engineering (2022–2027) with rigorous foundations in algorithms, machine learning pipelines, and distributed data processing.
+4. Seamless Remote Collaboration: Available for immediate start with complete timezone flexibility (UTC+2 / EMEA / US overlap) and proactive asynchronous communication.
+
+Attached is my tailored resume for your review. You can also explore my open-source engineering work on GitHub (https://github.com/example-candidate) and connect via LinkedIn (https://www.linkedin.com/in/example-candidate).
+
+Thank you for your consideration, and I look forward to the opportunity to discuss how my skill set can support Canonical's roadmap.
+
+Sincerely,
+
+Youssef Adel
+AI & Python Engineer
+Email: youssef.adel@example.com
+Phone: +20-100-000-0000

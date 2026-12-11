@@ -1,2 +1,4 @@
 # Sayyad AI (صَيّاد) Dependencies
 playwright>=1.40.0
+requests>=2.31.0
+dnspython>=2.6.1
